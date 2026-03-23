@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;1,100;1,200;1,300&display=swap');
+
+:root {
+  --font-display: 'Inter Tight', sans-serif;
+}
+
+body {
+  font-family: 'Inter Tight', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Minimal scrollbar */
+::-webkit-scrollbar {
+  width: 3px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+}
+
+/* Input placeholder color */
+::placeholder {
+  color: #ccc;
+  font-weight: 300;
+}
+
+/* Selection */
+::selection {
+  background: #111;
+  color: #fff;
+}
+
+/* Remove default h1-h4 margins on this site */
+h1, h2, h3, h4 {
+  margin: 0;
+}
